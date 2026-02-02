@@ -1,0 +1,5 @@
+Artificial Intelligence improves healthcare diagnostics.
+Machine learning enables predictive analytics.
+Retrieval Augmented Generation combines search and generation.
+Vector databases store embeddings for semantic similarity.
+Endee can be used in AI-driven information retrieval systems.
